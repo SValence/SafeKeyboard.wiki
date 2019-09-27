@@ -6,7 +6,7 @@
 
 #### 1. 崩溃问题
 
-使用的过程中会出现 `app` 崩溃的现象, 并报一下错误 :
+使用的过程中会出现 `app` 崩溃的现象, 并报以下错误 :
 
 ```java
 android.view.WindowManager$BadTokenException: Unable to add window -- token android.view.ViewRootImpl$W@714366e for displayid = 0 is not valid; is your activity running?
@@ -88,7 +88,7 @@ android.view.WindowManager$BadTokenException: Unable to add window -- token andr
 
 ### （二）. `AlertDialog` 中使用 `SafeKeyboard`
 
-`AlertDialog` 显示时是显示在所有 `View` 的上层, 所以无法对 `SafeKeyboard` 进行操作. 这里提供的解决方案为 : 使用 `DialogFraagment` , 在 `DialogFragment` 中的自定义布局文件中 : 
+`AlertDialog` 显示时是显示在所有 `View` 的上层, 所以无法对 `SafeKeyboard` 进行操作. 这里提供的解决方案为 : 使用 `DialogFragment` , 在 `DialogFragment` 中的自定义布局文件中 : 
 
 * 1. 重新实现一个类似于 `AlertDialog` 的布局, 使 `SafeKeyboard` 有位置可以显示并操作 .
   <br>样式图如下 : ( 详见 : `layout_dialog_fragment.xml` )
