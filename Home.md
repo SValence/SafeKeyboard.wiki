@@ -1,14 +1,30 @@
 # **SafeKeyboard**
 Android自定义安全软键盘，完全自定义，方便、安全、可靠
 
-下一步计划：改进键盘遮挡解决方案、增加换肤、一键使用、打包发布等功能
+下一步计划：增加换肤、一键使用、打包发布等功能
 
 详见:  [Android 自定义安全软键盘 SafeKeyboard 开发详细说明 2.0](https://github.com/SValence/SafeKeyboard/wiki/SafeKeyboard-2.0)
 
 预览<br>
-![image](https://github.com/SValence/SafeKeyboard/blob/master/explain_files/SafeKeyboard_preview_1.5x.gif)
+![image](explain_files/SafeKeyboard_preview_1.5x.gif)
 
 ## **历史更新**
+
+### 六、 2022/04/11
+* 1 . [新增] 新增 SafeKeyboardConfig 属性, 所有的键盘配置都在这里个对象里定义, 底层所有可在代码层修改的配置均在 SafeKeyboardConfig 中提供配置接口, 详细参考 MainActivity
+* 2 . [修改] 修改 SafeKeyboard 字母随机功能, 修复上个更新无法切换大小写的问题, 并修改大写未锁定时输入一个大写字母后切换为小写字母时又重复刷新字母位置的问题
+* 3 . [适配] 适配 SafeKeyboard 可设置每个 EditText 是否开启按键震动
+
+### 五、 2022/04/08
+* 1 . [修改] 修改 `SafeKeyboard` 为 `Library` (待提供接口以供上层修改必要数据)
+* 2 . [适配] 适配 `AndroidX`
+* 3 . [新增] 新增 字母键盘随机显示功能, 并修改开启随机的方式, 不直接在 `SafeKeyboardView` 中设置相关属性
+
+
+### 四、 2019/11/17
+* 1 . 修改 `SafeKeyboard` 显示后遮住目标 `EditText` 问题 (被遮挡时顶起目标 `EditText` 父 `View`) 功能实现逻辑, 解决动画效果不尽如人意的 BUG.
+* 2 . 增加按键震动功能(可选)
+
 
 ### 三、 2019/09/26
 * 1 . 解决 `SafeKeyboard` 在 `PopupWindow` 中显示会崩溃的问题 (关闭按键预览功能即可). 见 `issue#3`
